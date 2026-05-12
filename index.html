@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RicoPoint | Delivery en Iquitos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        /* Ocultar scrollbar en las categorías para móvil */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <h1 class="text-2xl font-bold text-orange-600 tracking-tight">RicoPoint</h1>
+                <div class="hidden md:flex items-center text-sm text-gray-500 border-l pl-4 border-gray-200">
+                    <span class="font-semibold text-black ml-1">Iquitos</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="text-sm font-medium text-gray-700">Mi Perfil</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 py-6">
+        
+        <div class="mb-8 relative">
+            <input type="text" placeholder="Buscar locales..." 
+                   class="w-full p-4 pl-12 rounded-full border border-gray-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-orange-500 transition-all">
+            <span class="absolute left-4 top-4 text-gray-400">
+                🔍
+            </span>
+        </div>
+
+        <div class="grid grid-cols-4 md:grid-cols-7 gap-4 mb-10 text-center">
+            <div class="cursor-pointer group">
+                <div class="bg-white aspect-square rounded-2xl shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-all">
+                    <span class="text-3xl">🍗</span>
+                </div>
+                <p class="text-xs mt-2 font-semibold">Rico Rico</p>
+            </div>
+            <div class="cursor-pointer group text-orange-600">
+                <div class="bg-white aspect-square rounded-2xl shadow-sm border-2 border-orange-500 flex items-center justify-center">
+                    <span class="text-3xl">🍗</span>
+                </div>
+                <p class="text-xs mt-2 font-bold italic">Pollo loco</p>
+            </div>
+            <div class="cursor-pointer group">
+                <div class="bg-white aspect-square rounded-2xl shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-all">
+                    <span class="text-3xl">🍗</span>
+                </div>
+                <p class="text-xs mt-2 font-semibold">KFC</p>
+            </div>
+            <div class="cursor-pointer group">
+                <div class="bg-white aspect-square rounded-2xl shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-all">
+                    <span class="text-3xl">🍗</span>
+                </div>
+                <p class="text-xs mt-2 font-semibold">Las terrazas</p>
+            </div>
+            <div class="cursor-pointer group">
+                <div class="bg-white aspect-square rounded-2xl shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-all">
+                    <span class="text-3xl">🍗</span>
+                </div>
+                <p class="text-xs mt-2 font-semibold">Trinchero</p>
+            </div>
+            <div class="cursor-pointer group">
+                <div class="bg-white aspect-square rounded-2xl shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-all">
+                    <span class="text-3xl">🍗</span>
+                </div>
+                <p class="text-xs mt-2 font-semibold">Don Bigote</p>
+            </div>
+            <div class="cursor-pointer group">
+                <div class="bg-white aspect-square rounded-2xl shadow-sm border border-gray-100 flex items-center justify-center group-hover:shadow-md transition-all">
+                    <span class="text-3xl">🍗</span>
+                </div>
+                <p class="text-xs mt-2 font-semibold">Taquito feroz</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
+            <div class="bg-orange-500 rounded-3xl p-8 text-white relative overflow-hidden h-40 flex flex-col justify-center cursor-pointer">
+                <h3 class="text-2xl font-bold">Cerca de ti</h3>
+                <span class="absolute right-4 bottom-2 text-6xl opacity-40">🥘</span>
+            </div>
+            <div class="bg-pink-500 rounded-3xl p-8 text-white relative overflow-hidden h-40 flex flex-col justify-center cursor-pointer">
+                <h3 class="text-2xl font-bold">Medios de pago</h3>
+                <span class="absolute right-4 bottom-2 text-6xl opacity-40">💳</span>
+            </div>
+        </div>
+
+        <div class="flex items-center justify-between mb-6">
+            <h2 class="text-2xl font-bold text-gray-800">Reseñas y opiniones</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-all border border-gray-100 flex flex-col">
+                <div class="relative h-44 bg-gray-100 rounded-t-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1512058560366-1a51042e5130?auto=format&fit=crop&w=500" class="w-full h-full object-cover opacity-80" alt="Chifa">
+                    <span class="absolute top-3 left-3 bg-emerald-500 text-white text-[10px] font-bold px-2 py-1 rounded">
+                        MISMO PRECIO QUE EN LOCAL
+                    </span>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                        <p class="text-white text-sm italic line-clamp-2">"Excelente chaufa, llegó calientito y el sabor es auténtico."</p>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-gray-800">Chifa Hechoy</h3>
+                        <div class="flex items-center gap-1">
+                            <span class="text-yellow-400">⭐</span>
+                            <span class="text-sm font-bold">4.9</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-500 text-[11px] mt-1 flex items-center gap-1">
+                        <span>🕒 20-35 min</span> • <span>S/ 3.00 envío</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-all border border-gray-100 flex flex-col">
+                <div class="relative h-44 bg-gray-100 rounded-t-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1562608107-73913c3ac4f1?auto=format&fit=crop&w=500" class="w-full h-full object-cover opacity-80" alt="Pollo">
+                    <span class="absolute top-3 left-3 bg-emerald-500 text-white text-[10px] font-bold px-2 py-1 rounded">
+                        40% DSCTO
+                    </span>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                        <p class="text-white text-sm italic line-clamp-2">"El pollo a la brasa más rico de Iquitos, y el descuento ayudó mucho."</p>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-gray-800">Luchala Ctv - Brasas</h3>
+                        <div class="flex items-center gap-1">
+                            <span class="text-yellow-400">⭐</span>
+                            <span class="text-sm font-bold">4.5</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-500 text-[11px] mt-1 flex items-center gap-1">
+                        <span>🕒 40-60 min</span> • <span>S/ 4.00 envío</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-md transition-all border border-gray-100 flex flex-col">
+                <div class="relative h-44 bg-gray-100 rounded-t-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=500" class="w-full h-full object-cover opacity-80" alt="Broaster">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-4">
+                        <p class="text-white text-sm italic line-clamp-2">"Las papas estaban crocantes y el ají es de otro mundo."</p>
+                    </div>
+                </div>
+                <div class="p-4">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-gray-800">Crack Broaster - Iquitos</h3>
+                        <div class="flex items-center gap-1">
+                            <span class="text-yellow-400">⭐</span>
+                            <span class="text-sm font-bold">4.7</span>
+                        </div>
+                    </div>
+                    <p class="text-gray-500 text-[11px] mt-1 flex items-center gap-1">
+                        <span>🕒 40-60 min</span> • <span>S/ 4.00 envío</span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
